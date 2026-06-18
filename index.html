@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modern Calculator</title>
+    <meta name="theme-color" content="#10263a">
+    <meta name="mobile-web-app-capable" content="yes">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+</head>
+
+<body>
+    <main class="page">
+        <div class="card calculator" role="application" aria-label="Calculator">
+            <header class="calc-header">
+                <h1 class="title">CalcPro</h1>
+                <button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+            </header>
+
+            <div class="display-wrap">
+                <input id="display" class="display" inputmode="decimal" aria-label="Calculator display" readonly>
+            </div>
+
+            <div class="buttons">
+                <button class="btn action" data-value="1">1</button>
+                <button class="btn" data-value="2">2</button>
+                <button class="btn action" data-action="clear">C</button>
+                <button class="btn action" data-action="delete" aria-label="Backspace">⌫</button>
+                <button class="btn op" data-value="3">3</button>
+                <button class="btn op" data-value="4">4</button>
+
+                <button class="btn" data-value="/">÷</button>
+                <button class="btn" data-value="*">×</button>
+                <button class="btn op" data-value="5">5</button>
+                <button class="btn op" data-value="6">6</button>
+
+                <button class="btn" data-value="-">-</button>
+                <button class="btn" data-value="+">+</button>
+                <button class="btn op" data-value="7">7</button>
+                <button class="btn op" data-value="8">8</button>
+
+                <button class="btn" data-value=".">.</button>
+                <button class="btn equal" data-action="calculate">=</button>
+                <button class="btn" data-value="9">9</button>
+                <button class="btn op" data-value="0">0</button>
+            </div>
+            <footer class="credits">Designed with care • Small, fast, responsive</footer>
+
+            <section class="history" aria-label="Calculation history">
+                <div class="history-header">
+                    <strong>History</strong>
+                    <button class="btn action small" data-action="clear-history"
+                        aria-label="Clear history">Clear</button>
+                </div>
+                <ul id="history-list" class="history-list" aria-live="polite"></ul>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
